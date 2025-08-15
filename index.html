@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PORTOFOLIO</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      text-decoration: none;
+    }
+
+    body {
+      margin: 0;
+      text-decoration: none;
+      background-color: white;
+    }
+
+    video {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      object-fit: cover;
+      z-index: -1;
+      height: 230%;
+
+    }
+
+    .hero {
+      padding: 35px 0;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero-container {
+      display: flex;
+      gap: 100px;
+      padding: 15px;
+      background-color: rgb(91, 25, 153);
+      border-radius: 25px;
+      box-shadow: 10px 15px 20px rgb(71, 70, 70);
+    }
+
+    .vero-pict {
+      width: 100px;
+    }
+
+    .vero-pict img {
+      width: 125px;
+      height: 125px;
+      object-fit: cover;
+      border-radius: 125%;
+    }
+
+    .vero-desc {
+      color: white;
+    }
+
+    .vero-desc a {
+      text-decoration: none;
+      color: white;
+    }
+
+    .navbar {
+      display: contents;
+    }
+
+    .navbar a {
+      text-decoration: none;
+      color: rgb(255, 255, 255);
+    }
+
+    ul {
+      box-shadow: 10px 15px 20px rgb(71, 70, 70);
+      background-color: rgb(91, 25, 153);
+      list-style-type: none;
+      margin: 0;
+      padding: 30px;
+      text-decoration: none;
+      display: flex;
+      gap: 30px;
+      font-size: large;
+      justify-content: center;
+    }
+
+    /*Ini buat esay*/
+    .esay {
+      background-color: rgb(91, 25, 153);
+      margin: 50px;
+      font-size: large;
+      color: white;
+      border-radius: 25px;
+      box-shadow: 10px 15px 20px rgb(71, 70, 70);
+      ;
+
+    }
+
+    .esay p {
+      padding: 25px;
+    }
+
+    /*ini untuk footer*/
+    .footer {
+      background-color: #1d1d1d;
+      color: #ccc;
+      padding: 40px 30px;
+      margin-top: 20%;
+      font-family: Arial, sans-serif;
+    }
+
+    .footer-container {
+      display: flex;
+      max-width: 950px;
+      margin: auto;
+    }
+
+    .cr {
+      position: absolute;
+      top:225%;
+      padding: 10px;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 15px;
+      font-style: italic;
+    }
+
+    .footer-col {
+      flex: 55px;
+      margin: 25px;
+    }
+
+    .footer-col h3 {
+      color: #fff;
+      margin-bottom: 15px;
+    }
+
+    .footer-col p {
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .footer-col a {
+      display: block;
+      color: #ccc;
+      text-decoration: none;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .footer-col a:hover {
+      color: #fff;
+    }
+
+    .lang-btn {
+      margin-top: 10px;
+      padding: 10px 16px;
+      background-color: #333;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <video autoplay muted loop>
+    <source src="asset/video/purple.mp4" type="video/mp4">
+  </video>
+  <div class="hero">
+    <div class="container hero-container">
+      <div class="vero-pict">
+        <img src="asset/image/kim.png" alt="foto" />
+      </div>
+      <div class="vero-desc">
+        <h1>Hello,</h1>
+        <h2>I'm Alvin Fikri Hakim</h2>
+        <br>
+        <p>Web Developer☯️<br>
+          UI/UX Design
+        </p>
+        <a href="#">Send</a>
+      </div>
+      <br />
+    </div>
+  </div>
+  <div class="navbar">
+    <nav style="background-color: #e3f2fd" data-bs-theme="light">
+      <!-- Navbar content -->
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contct.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="esay">
+    <p>
+      Hello, my name is Alvin. I'm a programmer.
+      I chose to be a UI/UX designer here, and I'd like to share a little about my educational background.
+      <br>
+      <br>
+      So, I attended SMKN 3 Metro, which is a fairly high-achieving IT school.
+      Of course, I majored in RPL (software engineering). I learned a lot from my chosen major, both technology-related
+      and otherwise.
+      <br>
+      <br>
+      I can't tell you much here, as you can see my about me page, which already has a lot of information about me.
+      If you're interested in my portfolio, you can contact me through the contact page provided.
+    </p>
+  </div>
+  <footer class="footer">
+    <div class="footer-container">
+      <!-- About -->
+      <div class="footer-col">
+        <h3>About</h3>
+        <p>
+          Selamat datang di website kami.
+          <br />
+          Apabila website ini mengalami bug atau kesalahan mohon dimaklumi,
+          dan jika anda memiliki saran atau kritik untuk website ini silahkan
+          hubungi contact di halaman selanjutnya yang sudah tersedia.
+        </p>
+        <button class="lang-btn">🌐 English</button>
+      </div>
+
+      <!-- Community -->
+      <div class="footer-col">
+        <h3>Community</h3>
+        <a href="#">SAHABAT ERROR</a>
+        <a href="#">NusantaraIT</a>
+        <a href="#">juniorIT</a>
+        <a href="#">Technologia</a>
+        <a href="#">DIGITalks</a>
+        <a href="#">PECELBOY</a>
+      </div>
+
+      <!-- Our Sites -->
+      <div class="footer-col">
+        <h3>Our Sites</h3>
+        <a href="#">ITalks</a>
+        <a href="#">DIGIForm</a>
+        <a href="#">NusantaraIT</a>
+      </div>
+      <!-- copyright -->
+      <div class="cr">
+        <p>
+          &copy; 2025 V1project-Web. Hak cipta dilindungi. Konten di situs ini
+          tidak boleh disalin tanpa izin tertulis.
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
